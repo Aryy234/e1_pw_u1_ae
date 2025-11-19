@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Registro</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+    <header>
+        <h1>Formulario de Registro</h1>
+    </header>
+    <nav>
+        <p>Sistema de Registro de Usuarios</p>
+    </nav>
+    <section>
+        <div class="formulario-container">
+            <form id="formularioRegistro">
+                <div class="campo">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+
+                <div class="campo">
+                    <label for="apellido">Apellido:</label>
+                    <input type="text" id="apellido" name="apellido" required>
+                </div>
+
+                <button type="button" id="btnAgregar">Agregar</button>
+            </form>
+        </div>
+
+        <div class="tabla-container">
+            <table id="tablaRegistros">
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Apellido</th>
+                    </tr>
+                </thead>
+                <tbody id="cuerpoTabla">
+                    <!-- Los registros se agregarán aquí -->
+                </tbody>
+            </table>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2025 Sistema de Registro</p>
+    </footer>
+
+    <script src="../js/funcionalidad.js"></script>
+</body>
+</html>
